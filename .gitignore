@@ -47,3 +47,4 @@ desktop.ini
 # Large unneeded NOAA raw inventory/station metadata (reproducibility uses station CSVs)
 data/raw/ghcn/ghcnd-inventory.txt
 data/raw/ghcn/ghcnd-stations.txt
+/Paper
